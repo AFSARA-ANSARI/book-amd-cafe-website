@@ -1,0 +1,7 @@
+{
+  "name": "book-caffe-ionic-new",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
